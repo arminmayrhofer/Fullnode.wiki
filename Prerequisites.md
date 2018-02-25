@@ -8,7 +8,7 @@ In order to make most use of this guide, you should be computer literate and hav
 Each section of this guide will outline the type of work that we are doing and which equipment is required. 
 It wil also outline a approximate time needed to work through the steps. The time will vary based on your experience level and other factors like internet bandwith etc.
 
-#Prerequisites
+# Prerequisites
 ## Software
 You will learn how to install the relevant components required for setting up and running a full node
 * Ubuntu or other Linux distribution.
