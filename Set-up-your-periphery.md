@@ -16,9 +16,11 @@ This guide will walk you through the VirtualBox setup
 * Open VirtualBox
 * Click 'New'
 * Select the follow parameters:
-![Ubuntu](https://github.com/alphamike01/Bitcoin-Fullnode/blob/master/Ubuntu_VB.png)
-   * Memory Size: Choose around 8 GB to allow sufficient space for Ubuntu to run.
-   * Use the default parameters on the 'File Location' page
+   * Screen 1
+   (Memory Size: Choose around 8 GB to allow sufficient space for Ubuntu to run)
+   ![Ubuntu](https://github.com/alphamike01/Bitcoin-Fullnode/blob/master/Ubuntu_VB.png)
+   * Screen 2
+   (Use the default parameters on the 'File Location' page)
    ![Ubuntu](https://github.com/alphamike01/Bitcoin-Fullnode/blob/master/Ubuntu_file_location.png)
 
 
