@@ -29,8 +29,8 @@ You will use this downloaded Ubuntu OS through VirtualBox.
    ![](https://github.com/alphamike01/Bitcoin-Fullnode/blob/master/Ubuntu_file_location.png)
 
 ## Launch Ubuntu
-*  Click on your newly created image
-![](https://github.com/alphamike01/Bitcoin-Fullnode/blob/master/Ubuntu_icon.png)
+* Click on your newly created image
+  ![](https://github.com/alphamike01/Bitcoin-Fullnode/blob/master/Ubuntu_icon.png)
 * Select 'Settings'
 * Select 'Storage'
 * Add CD image by clicking the CD symbol
