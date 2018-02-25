@@ -6,3 +6,7 @@ For more context on what a full node is and what you can do with it, please visi
 * Enable a regular user or bitcoin enthusiast without any software development background to run a full node at home
 * Push the cost down as much as possible by suggesting a competitive hardware configuration. Again, with the aim to enable anybody to run a full node with on a small budget
 * Provide a secure and fully encrypted node setup
+
+
+***
+NEXT CHAPTER: [Prerequisites](https://github.com/arminmayrhofer/Fullnode/wiki/Prerequisites)
