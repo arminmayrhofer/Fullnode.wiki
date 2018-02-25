@@ -15,9 +15,14 @@ This guide will walk you through the VirtualBox setup
 ## Create Ubuntu in VirtualBox
 * Open VirtualBox
 * Click 'New'
-* Select the follow parameters
-![Ubuntu](https://github.com/alphamike01/Bitcoin-Fullnode/blob/master/NewUbuntu.png)
-![alt text](url)
+* Select the follow parameters:
+![Ubuntu](https://github.com/alphamike01/Bitcoin-Fullnode/blob/master/Ubuntu_VB.png)
+   * Memory Size: Choose around 8 GB to allow sufficient space for Ubuntu to run.
+   * Use the default parameters on the 'File Location' page
+   ![Ubuntu](https://github.com/alphamike01/Bitcoin-Fullnode/blob/master/Ubuntu_file_location.png)
+
+
+* Open you newly created Ubuntu 
 
 Compare the [VirtualBox User Manual](https://www.virtualbox.org/manual/) for details
 
