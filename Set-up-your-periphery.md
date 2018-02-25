@@ -16,6 +16,7 @@ This guide will walk you through the VirtualBox setup
 * Open VirtualBox
 * Click 'New'
 * Select the follow parameters
+![](https://github.com/alphamike01/Fullnode.git/VirtualBox-NewUbuntu.png)
 
 Compare the [VirtualBox User Manual](https://www.virtualbox.org/manual/) for details
 
