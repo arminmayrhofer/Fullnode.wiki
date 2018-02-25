@@ -23,3 +23,6 @@ To allow sufficient computing power and low cost we suggest this setup.
 To save cost, you might be able to repurpose existing microSD cards or harddrives. Especially harddrives are abundantly in use as external USD-harddrives or inside laptops. Check your drawers.
 
 Please note that these are purely the expressions of our personal points of views and not purchase recommendations.
+
+***
+NEXT CHAPTER: [Setting up Ubuntu](https://github.com/arminmayrhofer/Fullnode/wiki/Setting-up-Ubuntu)
