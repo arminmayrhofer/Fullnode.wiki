@@ -28,12 +28,19 @@ You will use this downloaded Ubuntu OS through VirtualBox.
    (Use the default parameters on the 'File Location' page)
    ![](https://github.com/alphamike01/Bitcoin-Fullnode/blob/master/Ubuntu_file_location.png)
 
-## Initial Ubuntu Setup
-* Run Ubuntu by double-clicking or clicking 'Start'
+## Launch Ubuntu
+*  Click on your newly created image
 ![](https://github.com/alphamike01/Bitcoin-Fullnode/blob/master/Ubuntu_icon.png)
+* Select 'Settings'
+* Select 'Storage'
+* Add CD image by clicking the CD symbol
+![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/CD_image.png)
+* Click 'Choose Disk' and select the Ubuntu .iso image file you downloaded earlier
+* Confirm with 'OK'
+* Run Ubuntu by double-clicking or clicking 'Start'
 
-
-* Open you newly created Ubuntu 
+## Additional setup for Ubuntu
+> TBD - will share relevant and helpful software downloads we recommend for the process
 
 Compare the [VirtualBox User Manual](https://www.virtualbox.org/manual/) for details
 
