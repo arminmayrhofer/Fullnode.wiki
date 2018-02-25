@@ -8,11 +8,15 @@ To run Ubuntu in parallel to the Mac OS you can choose several methods, e.g.
 
 This guide will walk you through the VirtualBox setup
 
+## Download Ubuntu
+You will use this downloaded Ubuntu OS through VirtualBox.
+* Download from 'Ubuntu Desktop' from [here](https://www.ubuntu.com/download)
+
 ## Get VirtualBox
 * Download VirtualBox from the download page. Choose the version for OS X ([Download Page](https://www.virtualbox.org/wiki/Downloads))
 * Install VirtualBox by double-clicking the downloaded .dmg file and following the instructions in the installer
 
-## Create Ubuntu in VirtualBox
+## Create new Ubuntu Virtual Machine
 * Open VirtualBox
 * Click 'New'
 * Select the follow parameters:
